@@ -1,0 +1,9 @@
+streamlit
+pandas
+beautifulsoup4
+requests
+selenium
+webdriver-manager
+gspread
+oauth2client
+apify-client

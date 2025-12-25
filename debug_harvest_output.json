@@ -1,0 +1,45 @@
+[
+    {
+        "id": "ACwAAAI24c0BMavv_jLio8C30xelOOOXvyMgeSg",
+        "linkedinUrl": "https://www.linkedin.com/in/ACwAAAI24c0BMavv_jLio8C30xelOOOXvyMgeSg",
+        "firstName": "Ashrith",
+        "lastName": "M.",
+        "summary": "A technology leader with 15+ years of experience scaling teams and building cutting-edge AI/ML platforms, distributed systems, and enterprise solutions. Currently spearheading Amazon's flagship AGI Nova class model adoption initiatives, enabling organizations to leverage advanced LLMs through innovative fine-tuning methods on Bedrock and SageMaker platforms.\n\nAt Amazon, I've scaled engineering teams from 2 to 25+ members, managing a $50M+ infrastructure and leading several teams. Notable achievements include building Amazon's Gen AI ML platform, enabling 200+ multimodal science teams to process hundreds of petabytes of data, and improving ML model lifecycle efficiency by 66%.\n\nKey Leadership Achievements: \u2022 Scaled Alexa ML Data Cartography team, managing 200PB datasets and improving dataset discovery from 14% to 86% \u2022 Led multiple SEM/PLA teams generating $4B in revenue at Wayfair, processing 1TB of data daily \u2022 Architected and implemented large-scale ML models for image classification and real-time ad personalization (30ms latency for 100K ads) \u2022 Built and scaled successful MarTech, AdTech, and SaaS platforms from conception to production\n\nTechnical Expertise: \u2022 Gen AI & LLM Fine-tuning (DPO, PPO, Logit distillation) \u2022 Distributed Systems & Cloud Architecture \u2022 ML Platform Development & MLOps \u2022 Enterprise Integration (Salesforce, Informatica, RedHat Fuse) \u2022 Data Engineering \u2022 Visualization & Analytics \n\nLeadership Philosophy: I believe in nurturing high-performing teams through mentorship, clear prioritization, and creating an environment where innovation thrives. My track record shows consistent success in scaling teams while maintaining operational excellence and delivering breakthrough solutions that drive business value.\n\nPassionate about bridging the gap between cutting-edge technology and business outcomes, I specialize in building and leading high performing teams that transform complex technical challenges into scalable, production-ready solutions.\n\nMy mission is to build good software and build great software engineers (foster a better society) - by applying best practices, instigating a culture of innovation and collaboration, and providing mentorship and feedback. I am also passionate about learning new technologies and staying updated with the latest trends and developments in the field of AI.",
+        "openProfile": true,
+        "premium": true,
+        "currentPositions": [
+            {
+                "tenureAtPosition": {
+                    "numYears": 3,
+                    "numMonths": 10
+                },
+                "companyName": "Amazon",
+                "title": "Engineering Manager",
+                "current": true,
+                "tenureAtCompany": {
+                    "numYears": 3,
+                    "numMonths": 10
+                },
+                "startedOn": {
+                    "month": 3,
+                    "year": 2022
+                },
+                "companyId": "1586",
+                "companyLinkedinUrl": "https://www.linkedin.com/company/1586"
+            }
+        ],
+        "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQHDVX7GV9j1uw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1568479336801?e=1768435200&v=beta&t=LEH3UgbZqdD3gwGaxunoGJR3IMj2GBJZK46vQiEjBZ8",
+        "location": {
+            "linkedinText": "Greater Boston"
+        },
+        "_meta": {
+            "pagination": {
+                "totalElements": 5361913,
+                "totalPages": 100,
+                "pageNumber": 1,
+                "previousElements": 0,
+                "pageSize": 25
+            }
+        }
+    }
+]
